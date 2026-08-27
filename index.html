@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Abdoul Aziz Touré — Développeur front-end & marketing digital</title>
+    <meta
+      name="description"
+      content="Portfolio d'Abdoul Aziz Touré, développeur web front-end et diplômé en marketing digital : projets React, landing pages et stratégie SEO."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Abdoul Aziz Touré — Développeur front-end & marketing digital" />
+    <meta
+      property="og:description"
+      content="Projets React, landing pages performantes et stratégie SEO par Abdoul Aziz Touré."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Work+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <nav class="nav" aria-label="Navigation principale">
+          <a class="brand" href="index.html">A.A. Touré</a>
+          <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="skills.html">Compétences</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Ouvrir le menu">
+            <span></span><span></span><span></span>
+          </button>
+        </nav>
+      </div>
+      <div class="container">
+        <div class="mobile-menu">
+          <a href="index.html">Accueil</a>
+          <a href="about.html">À propos</a>
+          <a href="skills.html">Compétences</a>
+          <a href="contact.html">Contact</a>
+          <a class="btn btn-primary" href="contact.html">Me contacter</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="rule"></div>
+          <p class="eyebrow">Développeur front-end · Marketing digital</p>
+          <h1>Je conçois des interfaces web élégantes qui servent vos objectifs.</h1>
+          <p>
+            Étudiant en développement web front-end et diplômé en marketing digital, je combine code
+            propre et vision stratégique pour créer des expériences performantes.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projets">Voir mes projets</a>
+            <a class="btn btn-ghost" href="contact.html">Me contacter</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="projets">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">Sélection</p>
+            <h2>Projets récents</h2>
+            <p>Quatre réalisations qui illustrent mon double profil technique et marketing.</p>
+          </div>
+
+          <div class="grid grid-2">
+            <article class="card reveal">
+              <div class="card-media">
+                <img src="assets/project-dashboard.jpg" alt="Interface de tableau de bord analytique" loading="lazy" />
+              </div>
+              <div class="card-body">
+                <h3>Dashboard analytique</h3>
+                <p>Tableau de bord de suivi d'indicateurs avec graphiques dynamiques et filtres temps réel.</p>
+                <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              </div>
+            </article>
+
+            <article class="card reveal">
+              <div class="card-media">
+                <img src="assets/project-ecommerce.jpg" alt="Page produit d'une boutique en ligne" loading="lazy" />
+              </div>
+              <div class="card-body">
+                <h3>Boutique en ligne</h3>
+                <p>Catalogue produit responsive avec panier persistant géré en JavaScript et localStorage.</p>
+                <ul class="tags"><li>Responsive</li><li>Panier</li><li>UX</li></ul>
+              </div>
+            </article>
+
+            <article class="card reveal">
+              <div class="card-media">
+                <img src="assets/project-marketing.jpg" alt="Landing page de campagne marketing" loading="lazy" />
+              </div>
+              <div class="card-body">
+                <h3>Landing page de campagne</h3>
+                <p>Page d'atterrissage optimisée SEO et conversion, testée en A/B sur deux accroches.</p>
+                <ul class="tags"><li>SEO</li><li>Conversion</li><li>Analytics</li></ul>
+              </div>
+            </article>
+
+            <article class="card reveal">
+              <div class="card-media">
+                <img src="assets/project-weather.jpg" alt="Application météo affichant les prévisions" loading="lazy" />
+              </div>
+              <div class="card-body">
+                <h3>Application météo</h3>
+                <p>Consommation d'une API publique en fetch, avec gestion des erreurs et recherche de ville.</p>
+                <ul class="tags"><li>API</li><li>Fetch</li><li>Async</li></ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="grid grid-3">
+            <div class="reveal">
+              <h2>Code soigné</h2>
+              <p class="muted">HTML sémantique, CSS structuré et JavaScript lisible, sans dépendance inutile.</p>
+            </div>
+            <div class="reveal">
+              <h2>Vision marketing</h2>
+              <p class="muted">Chaque page est pensée pour le référencement et la conversion.</p>
+            </div>
+            <div class="reveal">
+              <h2>Performance</h2>
+              <p class="muted">Sites légers, accessibles et parfaitement responsives sur tous les écrans.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <p class="brand">A.A. Touré</p>
+            <p>Développeur web front-end & diplômé en marketing digital.</p>
+          </div>
+          <div>
+            <h3>Navigation</h3>
+            <ul>
+              <li><a href="index.html">Accueil</a></li>
+              <li><a href="#À-propos">À propos</a></li>
+              <li><a href="#Compétences">Compétences</a></li>
+              <li><a href="#Contact">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Réseaux</h3>
+            <ul>
+              <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+              <li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a href="mailto:contact@abdoulaziztoure.com">E-mail</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© <span id="year">2026</span> Abdoul Aziz Touré. Tous droits réservés.</span>
+          <span>HTML · CSS · JavaScript</span>
+        </div>
+      </div>
+    </footer>
+
+    <button class="to-top" type="button" aria-label="Retour en haut">↑</button>
+    <script src="script.js"></script>
+  </body>
+</html>

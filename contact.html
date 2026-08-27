@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact — Abdoul Aziz Touré</title>
+    <meta
+      name="description"
+      content="Contactez Abdoul Aziz Touré pour un projet web front-end, une landing page ou une mission marketing digital."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Contact — Abdoul Aziz Touré" />
+    <meta property="og:description" content="Écrivez-moi pour discuter de votre projet web ou marketing." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Work+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <nav class="nav" aria-label="Navigation principale">
+          <a class="brand" href="index.html">A.A. Touré</a>
+          <ul class="nav-links">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="skills.html">Compétences</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Ouvrir le menu">
+            <span></span><span></span><span></span>
+          </button>
+        </nav>
+      </div>
+      <div class="container">
+        <div class="mobile-menu">
+          <a href="index.html">Accueil</a>
+          <a href="about.html">À propos</a>
+          <a href="skills.html">Compétences</a>
+          <a href="contact.html">Contact</a>
+          <a class="btn btn-primary" href="contact.html">Me contacter</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div class="rule"></div>
+            <p class="eyebrow">Parlons de votre projet</p>
+            <h1>Contact</h1>
+            <p>Un site à créer, une landing page à optimiser ou une simple question ? Écrivez-moi.</p>
+          </div>
+
+          <div class="grid grid-2">
+            <form class="form reveal" id="contact-form" novalidate>
+              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+
+              <div class="field" data-field="name">
+                <label for="name">Nom complet</label>
+                <input type="text" id="name" name="name" placeholder="Votre nom" autocomplete="name" />
+                <p class="error"></p>
+              </div>
+
+              <div class="field" data-field="email">
+                <label for="email">Adresse e-mail</label>
+                <input type="email" id="email" name="email" placeholder="vous@exemple.com" autocomplete="email" />
+                <p class="error"></p>
+              </div>
+
+              <div class="field" data-field="message">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" placeholder="Décrivez votre projet…"></textarea>
+                <p class="error"></p>
+              </div>
+
+              <button class="btn btn-primary" type="submit">Envoyer le message</button>
+              <p class="muted" style="font-size: 0.8rem">
+                Ce formulaire est validé côté client en JavaScript, sans envoi vers un serveur.
+              </p>
+            </form>
+
+            <div class="reveal">
+              <h2>Coordonnées</h2>
+              <ul class="contact-links">
+                <li><a href="mailto:contact@abdoulaziztoure.com">contact@abdoulaziztoure.com</a></li>
+                <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+                <li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
+                <li>Dakar, Sénégal — disponible en télétravail</li>
+              </ul>
+              <p class="muted" style="margin-top: 2rem">
+                Je réponds généralement sous 24 heures, du lundi au vendredi.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <p class="brand">A.A. Touré</p>
+            <p>Développeur web front-end & diplômé en marketing digital.</p>
+          </div>
+          <div>
+            <h3>Navigation</h3>
+            <ul>
+              <li><a href="index.html">Accueil</a></li>
+              <li><a href="about.html">À propos</a></li>
+              <li><a href="skills.html">Compétences</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3>Réseaux</h3>
+            <ul>
+              <li><a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a></li>
+              <li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a href="mailto:contact@abdoulaziztoure.com">E-mail</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© <span id="year">2026</span> Abdoul Aziz Touré. Tous droits réservés.</span>
+          <span>HTML · CSS · JavaScript</span>
+        </div>
+      </div>
+    </footer>
+
+    <button class="to-top" type="button" aria-label="Retour en haut">↑</button>
+    <script src="script.js"></script>
+  </body>
+</html>
